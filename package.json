@@ -1,0 +1,24 @@
+{
+  "name": "eth-explorer",
+  "version": "1.0.0",
+  "description": "Self-learning project to explore Ethereum blockchain using Ethers.js and Node.js",
+  "type": "module",
+  "main": "src/latest-block.js",
+  "scripts": {
+    "latestBlock": "node src/latest-block.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ethereum",
+    "ethers",
+    "javascript",
+    "blockchain",
+    "applied-cryptography"
+  ],
+  "author": "Yessie",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "ethers": "^6.17.0"
+  }
+}
